@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  odm:
+    image: opendronemap/odm:latest
+    volumes:
+      - ./imagery:/data/images
+      - ./outputs:/data/output
+    command: --project-path /data --output /data/output
